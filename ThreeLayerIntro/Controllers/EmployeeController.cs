@@ -8,7 +8,7 @@ namespace ThreeLayerIntro.Controllers
     public class EmployeeController : Controller
     {
         private readonly IEmployeeService employeeService;
-        //lkjhdlsifhah
+
         public EmployeeController(IEmployeeService employeeService)
         {
             this.employeeService = employeeService;
